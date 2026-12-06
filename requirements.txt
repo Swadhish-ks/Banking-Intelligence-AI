@@ -1,0 +1,47 @@
+
+# ==========================================
+# BANKING INTELLIGENCE AI
+# Python 3.12
+# ==========================================
+
+# Core data analysis
+pandas
+numpy
+scikit-learn
+
+# Frontend
+streamlit
+
+# PDF processing
+pymupdf
+
+# Gemini AI
+google-genai
+
+# Environment configuration
+python-dotenv
+
+# RAG and vector database
+chromadb
+sentence-transformers
+
+# Agent orchestration
+langgraph
+langchain-core
+
+# Security and guardrails
+pydantic
+presidio-analyzer
+presidio-anonymizer
+
+# RAG and LLM evaluation
+ragas
+deepeval
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Testing
+pytest
